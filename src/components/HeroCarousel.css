@@ -1,0 +1,162 @@
+/* Facilities Hero Carousel Styles */
+.facilities-hero-carousel {
+    height: 70vh;
+    position: relative;
+    overflow: hidden;
+    margin-top: 80px;
+  }
+  
+  .facilities-hero-carousel .carousel-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+  }
+  
+  .facilities-hero-carousel .carousel-slides {
+    display: flex;
+    transition: transform 0.8s ease;
+    height: 100%;
+  }
+  
+  .facilities-hero-carousel .carousel-slide {
+    min-width: 100%;
+    position: relative;
+    height: 100%;
+  }
+  
+  .facilities-hero-carousel .carousel-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+  
+  .facilities-hero-carousel .carousel-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(
+      135deg,
+      rgba(214, 176, 6, 0.3) 0%,
+      rgba(0, 0, 0, 0.6) 100%
+    );
+  }
+  
+  .facilities-hero-carousel .carousel-content {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    z-index: 2;
+  }
+  
+  .facilities-hero-carousel .carousel-content h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+    font-weight: 700;
+  }
+  
+  .facilities-hero-carousel .carousel-content p {
+    font-size: 1.3rem;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  
+  .facilities-hero-carousel .carousel-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.8);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: var(--transition);
+    z-index: 10;
+    border: none;
+    font-size: 1.2rem;
+    color: var(--primary);
+  }
+  
+  .facilities-hero-carousel .carousel-nav:hover {
+    background: white;
+    transform: translateY(-50%) scale(1.1);
+  }
+  
+  .facilities-hero-carousel .carousel-prev {
+    left: 20px;
+  }
+  
+  .facilities-hero-carousel .carousel-next {
+    right: 20px;
+  }
+  
+  .facilities-hero-carousel .carousel-dots {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+    z-index: 10;
+  }
+  
+  .facilities-hero-carousel .carousel-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.5);
+    cursor: pointer;
+    transition: var(--transition);
+    border: none;
+  }
+  
+  .facilities-hero-carousel .carousel-dot.active {
+    background: var(--primary);
+    transform: scale(1.2);
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .facilities-hero-carousel {
+      height: 50vh;
+      margin-top: 70px;
+    }
+    
+    .facilities-hero-carousel .carousel-content h1 {
+      font-size: 2.5rem;
+    }
+    
+    .facilities-hero-carousel .carousel-content p {
+      font-size: 1.1rem;
+      padding: 0 20px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .facilities-hero-carousel {
+      height: 40vh;
+    }
+    
+    .facilities-hero-carousel .carousel-content h1 {
+      font-size: 2rem;
+    }
+    
+    .facilities-hero-carousel .carousel-content p {
+      font-size: 1rem;
+    }
+  }
